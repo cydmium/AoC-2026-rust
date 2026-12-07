@@ -5,8 +5,16 @@
 Solutions for [Advent of Code](https://adventofcode.com/) in [Rust](https://www.rust-lang.org/).
 
 <!--- advent_readme_stars table --->
+| Day | Part 1 | Part 2 |
+| :---: | :---: | :---:  |
+| [Day 1](./src/bin/01.rs) | ⭐️ | ⭐️ |
+| [Day 2](./src/bin/02.rs) | ⭐️ | ⭐️ |
 
 <!--- benchmarking table --->
+| Day | Part 1 | Part 2 |
+| :---: | :---: | :---:  |
+| [Day 1](./src/bin/01.rs) | `64.2µs` | `64.9µs` |
+| [Day 2](./src/bin/02.rs) | `9.3µs` | `13.6µs` |
 
 ---
 
